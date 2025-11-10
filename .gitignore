@@ -41,3 +41,6 @@ app-example
 # generated native folders
 /ios
 /android
+
+# previne que a chave secreta seja exposta em repositórios públicos.
+.env
